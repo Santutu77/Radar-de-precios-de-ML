@@ -1,0 +1,9 @@
+﻿config.json
+radar_data.db
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.venv/
+venv/

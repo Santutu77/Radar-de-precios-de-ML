@@ -1,0 +1,14 @@
+{
+  "ml_client_id": "",
+  "ml_client_secret": "",
+  "ml_access_token": "",
+  "ml_token_expires_at": 0.0,
+  "site_id": "MLA",
+  "arg_rate_source": "usdt",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "telegram_notify_on_drop": true,
+  "auto_monitor_enabled": false,
+  "auto_monitor_interval_min": 30,
+  "cached_rates": {}
+}
